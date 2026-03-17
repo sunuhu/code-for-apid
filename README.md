@@ -1,1 +1,1 @@
-# code-for-apid
+Sentence source code repo for tests only
